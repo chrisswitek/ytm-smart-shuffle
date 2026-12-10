@@ -59,6 +59,7 @@ Click the extension's icon in your browser toolbar to:
 - No servers of its own, no tracking, no analytics.
 - It only runs on `music.youtube.com` and only talks to YouTube Music itself, through the page's own signed-in connection.
 - Settings are stored with your browser's extension storage. The list of songs you removed stays in your browser's local storage for `music.youtube.com`.
+- Full details: [Privacy Policy](PRIVACY.md).
 
 ## How it's built
 
