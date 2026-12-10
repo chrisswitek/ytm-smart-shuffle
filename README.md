@@ -37,7 +37,7 @@ so the suggestions follow your taste. Songs already in your queue, and songs you
 4. Click **Load unpacked** and select the unzipped folder (the one with `manifest.json` in it).
 5. Open or refresh [music.youtube.com](https://music.youtube.com) and click shuffle twice.
 
-### Firefox (128 or newer)
+### Firefox (140 or newer)
 
 1. Download and unzip the release.
 2. Open `about:debugging#/runtime/this-firefox`.

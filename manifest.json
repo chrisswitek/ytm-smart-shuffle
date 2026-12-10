@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Smart Shuffle for YouTube Music",
   "short_name": "Smart Shuffle",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Unofficial Smart Shuffle for YouTube Music: click shuffle twice to mix songs you'll probably like into your queue.",
   "minimum_chrome_version": "111",
   "icons": {
@@ -38,7 +38,10 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "smart-shuffle-ytm@chrisswitek.github.io",
-      "strict_min_version": "128.0"
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   }
 }
