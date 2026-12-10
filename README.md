@@ -28,7 +28,15 @@ so the suggestions follow your taste. Songs already in your queue, and songs you
 
 ## Install
 
-### Chrome, Edge, Brave, Opera, Vivaldi
+| Browser | Where to get it |
+|---------|-----------------|
+| Firefox | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/smart-shuffle-youtube-music/) (in review) |
+| Microsoft Edge | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mjdfknflbjabmcbdnpnbohokmeplombp) (in review) |
+| Chrome, Brave, Opera, Vivaldi | Install by hand from the [latest release](../../releases/latest) (steps below) |
+
+The store links start working once each store has approved the add-on.
+
+### Chrome, Edge, Brave, Opera, Vivaldi (by hand)
 
 1. [Download the latest release](../../releases/latest) (`smart-shuffle-ytm-vX.Y.Z.zip`) and unzip it,
    or clone this repository.
