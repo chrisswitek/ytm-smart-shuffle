@@ -39,6 +39,12 @@ so the suggestions follow your taste. Songs already in your queue, and songs you
 
 ### Firefox (140 or newer)
 
+**Easiest:** install it from Firefox Add-ons:
+<https://addons.mozilla.org/firefox/addon/smart-shuffle-youtube-music/>
+(the first version is in review, so the page may not be live yet).
+
+Or load it by hand:
+
 1. Download and unzip the release.
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on…** and pick `manifest.json`.
