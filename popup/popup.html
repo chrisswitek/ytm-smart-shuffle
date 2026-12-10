@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Smart Shuffle</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon48.png" alt="" width="32" height="32">
+    <div>
+      <h1>Smart Shuffle</h1>
+      <p class="sub">for YouTube Music</p>
+    </div>
+  </header>
+
+  <label class="row switch">
+    <span>Enable Smart Shuffle</span>
+    <input type="checkbox" id="enabled">
+  </label>
+
+  <label class="row" for="every">
+    <span>Add a recommendation after every</span>
+    <span class="every"><input type="range" id="every" min="1" max="10" step="1"> <output id="everyOut"></output> songs</span>
+  </label>
+
+  <label class="row switch">
+    <span>Show pop-up messages</span>
+    <input type="checkbox" id="showToasts">
+  </label>
+
+  <section class="how">
+    <h2>How to use</h2>
+    <ol>
+      <li>Click <b>shuffle</b> once: normal shuffle.</li>
+      <li>Click it again: <b>Smart Shuffle</b> ✦. Songs you’ll probably like get mixed into your queue and are marked with a sparkle.</li>
+      <li>Click again to turn shuffle off and remove the suggestions.</li>
+    </ol>
+    <p>Hover a sparkle in the queue and click it to remove that song. It won’t be suggested again.</p>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
