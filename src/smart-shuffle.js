@@ -59,7 +59,9 @@
     // Fallback: plain InnerTube request (not personalised if signed out).
     const key = window.ytcfg?.get('INNERTUBE_API_KEY');
     const context = window.ytcfg?.get('INNERTUBE_CONTEXT');
-    const res = await fetch(`/youtubei/v1${path}?key=${key}&prettyPrint=false`, {
+    const query = new URLSearchParams({ prettyPrint: 'false' });
+    if (key) query.set('key', key);
+    const res = await fetch(`/youtubei/v1${path}?${query}`, {
       method: 'POST',
       credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
@@ -233,6 +235,8 @@
       recIds.delete(videoId);
       saveRecs();
       toast('Removed. Smart Shuffle won’t suggest that one again.');
+    } else {
+      toast('Smart Shuffle won’t suggest that one again.');
     }
   }
 
@@ -328,13 +332,14 @@
   const onBadge = (event) => {
     const badge = event.target.closest?.('.ss-badge');
     if (!badge) return;
+    if (event.type === 'keydown' && event.key !== 'Enter' && event.key !== ' ') return;
     event.stopImmediatePropagation();
     event.preventDefault();
-    if (event.type !== 'click') return;
+    if (event.type !== 'click' && event.type !== 'keydown') return;
     const id = badge.closest('ytmusic-player-queue-item')?.data?.videoId;
     if (id) removeOne(id);
   };
-  for (const type of ['click', 'mousedown', 'mouseup', 'pointerdown', 'pointerup']) {
+  for (const type of ['click', 'keydown', 'mousedown', 'mouseup', 'pointerdown', 'pointerup']) {
     window.addEventListener(type, onBadge, true);
   }
 

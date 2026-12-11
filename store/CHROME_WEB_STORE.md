@@ -6,10 +6,10 @@ Everything to copy and paste into the Chrome Web Store dashboard is below.
 
 | What | Where |
 |------|-------|
-| Upload zip | `smart-shuffle-ytm-v1.0.2.zip` from the [latest release](https://github.com/chrisswitek/ytm-smart-shuffle/releases/latest) |
+| Upload zip | `smart-shuffle-ytm-v1.0.3.zip` from the [latest release](https://github.com/chrisswitek/ytm-smart-shuffle/releases/latest) |
 | Store icon (128×128) | [`icons/icon128.png`](../icons/icon128.png) |
 | Small promo tile (440×280) | [`store/promo-tile-440x280.png`](promo-tile-440x280.png) |
-| Screenshots (1280×800) | Take these yourself (see the guide below) |
+| Screenshots (1280×800) | [`store/screenshot-1-1280x800.png`](screenshot-1-1280x800.png), [`2`](screenshot-2-1280x800.png), [`3`](screenshot-3-1280x800.png) |
 | Privacy policy URL | `https://github.com/chrisswitek/ytm-smart-shuffle/blob/main/PRIVACY.md` |
 
 ## Store listing tab
